@@ -1,79 +1,172 @@
-# Welcome to Masoud Arefi's GitHub!
+<div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=MaSOouD69&color=brightgreen)
+# Hi, I'm Masoud Arefi 👋
 
-I'm a seasoned Data Analyst with a background in engineering and data science, focusing on leveraging data to drive strategic decision-making in technology-focused sectors.
+### Data Analyst | Industrial Engineering | Applied AI
 
-![Masoud's GitHub stats](https://github-readme-stats.vercel.app/api?username=MaSOouD69&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=MaSOouD69&layout=compact&theme=radical)
+📍 Greater Vancouver, Canada
 
-## About Me
-👨‍💻 With a robust foundation in both the theoretical and practical aspects of data science and analytics, I strive to bridge the gap between data and actionable insights.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/masoud-arefi/)
+[![Gmail](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:masooud.arefi.69@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MaSOouD69?tab=repositories)
 
-🔍 I'm particularly passionate about machine learning and predictive analytics, constantly seeking out new challenges that push the envelope of what's possible with data.
+</div>
 
-## Skills
-`Python` | `R` | `SQL` | `NumPy` | `Pandas` | `SciPy` | `Tableau` | `Power BI` | `Machine Learning` | `AWS` | `Big Data`
+---
 
-## Latest Projects
-<!-- PROJECT:START -->
-- [Predicting Loan Default with A Machine Learning Approach: Paycast 💰](https://github.com/MaSOouD69/Loan_Predictor)
-- [Stroke Tool Prediction 🧠](https://github.com/MaSOouD69/Stroke-Prediction-Web-App-Tool)
-<!-- PROJECT:END -->
+## 👨‍💻 About Me
 
-## Connect with Me
-- 📫 **Email**: [masooud.arefi.69@gmail.com](mailto:masooud.arefi.69@gmail.com)
-- 💼 **LinkedIn**: [Masoud Arefi](https://www.linkedin.com/in/masoud-arefi/)
-- 🌐 **Website**: Coming soon!
+I'm a Data Analyst with a background in Industrial Engineering, Systems Analysis, and Data Science.
 
-Feel free to explore my repositories, and let's connect to discuss opportunities, collaborations, or just to share ideas!
+I combine analytical thinking, programming, and engineering principles to solve real-world business and operational problems.
 
-## Projects
-### Data Scientist | Predicting Loan Default with A Machine Learning Approach: Paycast 💰
-![Loan Default Prediction](images/5.%20Loan%20Default%20Prediction.png)
-- **Objective**: Predict loan defaults using various machine learning models.
-- **Tools**: Python, Scikit-learn, XGBoost, Matplotlib, Pandas, NumPy
-- **Highlights**:
-  - Implemented data cleaning and preprocessing on an extensive dataset.
-  - Explored relationships and insights using Exploratory Data Analysis.
-  - Trained and evaluated models, including Logistic Regression, Decision Tree, Random Forest, and XGBoost, for accurate loan default prediction.
-  - Gained valuable insights into risk management, lending behaviors, and financial decision-making.
-- [View Project](https://github.com/MaSOouD69/Loan_Predictor)
+My interests span business intelligence, predictive analytics, data engineering, and AI-powered automation.
 
-### Capstone Project: Stroke Tool Prediction
-![Stroke Prediction](images/Why%20we%20die.jpg)
-- **Objective**: Develop a predictive tool for stroke risk assessment with a web interface.
-- **Tools**: Python, Streamlit, Matplotlib, Scikit-learn, Nltk, Pandas, NumPy, Seaborn.
-- **Highlights**:
-  - Created an interactive web application for stroke prediction.
-  - Implemented machine learning models to predict stroke risk based on user input.
-  - Developed user-friendly interface to ensure ease of use for non-technical users.
-- [View Project](https://github.com/MaSOouD69/Stroke-Prediction-Web-App-Tool)
-- [Try the Tool](https://stroke-prediction-zmzmmwv9pbxyxg9ylsffdn.streamlit.app/)
+- 🔭 Currently building **LoadMap Vancouver**
+- 🤖 Exploring AI agents, context engineering, and intelligent automation
+- 📊 Passionate about data-driven decision-making and process improvement
+- 🏗️ Interested in building reliable data systems and practical applications
+- 🌱 Continuously learning and experimenting with emerging technologies
+- 🤝 Open to professional opportunities and collaborative projects
 
-### Data Scientist | Sentiment Analysis on Hotel Reviews 🏨 (Dec 2023)
-![Hotel Reviews](images/3.%20Hotel%20Reviews.png)
-- **Objective**: Implemented topic modeling and sentiment analysis for user reviews.
-- **Tools**: Python, Matplotlib, Scikit-learn, Nltk, Seaborn, Pandas, NumPy
-- **Highlights**:
-  - Focused on feature engineering and natural language processing techniques.
-  - Employed classification models to gain insights into user behavior.
-  - Improved conversion rate by understanding customer sentiments.
-- [View Project](https://github.com/MaSOouD69/hotel-reviews-assignment)
+---
 
-### Data Analyst | Predictive Analysis of West Nile Virus Spread 🦟 (Nov 2023)
-![Virus Spread](images/2.%20Virus%20Spread.png)
-- **Objective**: Employed ETL processes to prepare mosquito tracking data for analysis.
-- **Tools**: Python, Seaborn, Pandas, NumPy
-- **Highlights**:
-  - Leveraged statistical knowledge to analyze West Nile Virus spread through extensive exploratory data analysis.
-  - Utilized visualizations in Python and conducted hypothesis and correlation testing (t-test, Chi-square test).
-  - Implemented regression predictive modeling to understand mosquito tracking data.
+## 🚀 Currently Building
 
-### Data Analyst | Trend Analysis and Visualization of Bixi Bike Usage 🚲 (Dec 2023)
-![Bike Usage](images/1.%20Bike%20Usage.png)
-- **Objective**: Integrated in-depth data analysis, interactive Tableau visualizations, and proficient SQL querying for exploratory analysis to reveal trends and behaviors in Bixi bike usage.
-- **Tools**: Python, Tableau, SQL
-- **Highlights**:
-  - Crafted an insightful visualization dashboard with drill-down capabilities to accommodate data inquiries.
-  - Reported findings and insights effectively through professional documentation that merged data-driven insights with robust visualization techniques.
+### 🚚 [LoadMap Vancouver](https://github.com/MaSOouD69/VanTown)
+
+> Helping delivery drivers find loading locations in downtown Vancouver.
+
+A personal project combining urban logistics, database engineering, and data quality management to address last-mile delivery challenges.
+
+#### Key Features & Progress
+
+- ✅ Designed a relational database with five structured tables
+- ✅ Implemented automated database validation
+- ✅ Established data verification and publication controls
+- ✅ Developed automated tests for database reliability
+- 🔨 Planning real-world data collection and integration
+- 🔨 Designing a mobile-friendly interactive map
+
+**Technology Stack**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+🟡 **Status:** In development — Database foundation completed.
+
+[View Repository](https://github.com/MaSOouD69/VanTown) · [Data Dictionary](https://github.com/MaSOouD69/VanTown/blob/main/docs/data_dictionary.md) · [Project Roadmap](https://github.com/MaSOouD69/VanTown/blob/main/docs/roadmap.md)
+
+---
+
+## 📊 Featured Projects
+
+| Project | Domain | Technologies |
+|:---|:---|:---|
+| 🚚 [LoadMap Vancouver](https://github.com/MaSOouD69/VanTown) | Logistics & Data Engineering | Python, SQLite, Pytest |
+| 💰 [Paycast](https://github.com/MaSOouD69/Loan_Predictor) | Financial Risk Analytics | Python, XGBoost, Scikit-learn |
+| 🚲 [BIXI Bike Sharing](images/1.%20Bike%20Usage.png) | Business Intelligence | SQL, Tableau, Python |
+| 🏨 [Hotel Review Analysis](https://github.com/MaSOouD69/Hotel-reviews-Segmentation) | Customer Analytics | NLP, NLTK, Python |
+| 🧠 [Stroke Prediction](https://github.com/MaSOouD69/Stroke-Prediction-Web-App-Tool) | Predictive Analytics | Streamlit, Machine Learning |
+| 🦟 [West Nile Virus Analysis](images/2.%20Virus%20Spread.png) | Statistical Analysis | Python, Pandas, Seaborn |
+
+---
+
+## 🛠️ Technical Expertise
+
+### Programming & Databases
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+
+### Business Intelligence & Visualization
+
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logoColor=white)
+![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
+
+### Data Science & Machine Learning
+
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
+![Scikit-Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge&logoColor=white)
+![NLTK](https://img.shields.io/badge/NLTK-154F3C?style=for-the-badge&logoColor=white)
+
+### Development & Cloud
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+
+---
+
+## 🤖 Currently Exploring
+
+| Area | Focus |
+|:---|:---|
+| 🧠 AI Agents | Intelligent workflows and task automation |
+| 📝 Context Engineering | Efficient skill loading and LLM reliability |
+| 🏗️ Data Engineering | Data pipelines, validation and quality |
+| 🗺️ Geospatial Analytics | Urban mobility and last-mile logistics |
+| ⚙️ AI-Assisted Development | Software development and automated testing |
+| 📈 Operations Analytics | Process optimization and business performance |
+
+---
+
+## ✍️ Technical Writing
+
+I share ideas, lessons, and technical insights about data, artificial intelligence, and software development.
+
+### 🧠 [Why Your AI Agent Gets “Lost in the Middle”](https://www.linkedin.com/posts/masoud-arefi_why-your-ai-agent-gets-lost-in-the-middle-activity-7500328972828893184-OjI1)
+
+Exploring how selective skill loading, context management, and instruction organization can improve AI agent reliability.
+
+[Read more on LinkedIn →](https://www.linkedin.com/in/masoud-arefi/recent-activity/all/)
+
+---
+
+## 🎓 Professional Background
+
+- 🎓 Industrial Engineering & Systems Analysis
+- 📚 Data Science — BrainStation
+- 📦 Professional experience at Amazon
+- 🌎 Based in Greater Vancouver, British Columbia, Canada
+
+---
+
+## 🎯 Areas of Interest
+
+`Data Analytics` · `Business Intelligence` · `Data Engineering`
+
+`Operations Analytics` · `Applied AI` · `Machine Learning`
+
+`Supply Chain Analytics` · `Process Optimization` · `Automation`
+
+---
+
+<div align="center">
+
+## 🤝 Let's Connect
+
+I'm always interested in discussing data, technology, innovative solutions, and new professional opportunities.
+
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/masoud-arefi/)
+[![Email](https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:masooud.arefi.69@gmail.com)
+
+<br>
+
+![Profile Views](https://komarev.com/ghpvc/?username=MaSOouD69&color=0e75b6&style=flat-square&label=Profile+Views)
+
+</div>
